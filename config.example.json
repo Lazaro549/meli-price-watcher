@@ -1,0 +1,27 @@
+{
+  "check_interval_minutes": 60,
+
+  "email": {
+    "smtp_host": "smtp.gmail.com",
+    "smtp_port": 587,
+    "sender": "your_email@gmail.com",
+    "password": "your_app_password",
+    "recipients": [
+      "destination@email.com"
+    ]
+  },
+
+  "items": [
+    {
+      "id": "MLA123456789",
+      "threshold": 50000,
+      "alert_on_drop": true,
+      "_note": "Alert if price <= 50000 ARS, or if it drops vs the previous check"
+    },
+    {
+      "id": "MLA987654321",
+      "threshold": 120000,
+      "alert_on_drop": false
+    }
+  ]
+}
