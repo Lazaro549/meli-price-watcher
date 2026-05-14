@@ -74,12 +74,12 @@ meli-price-watcher/
 - [ ] Multi-country support (MLA=AR, MLB=BR, MLM=MX...)
 - [ ] Telegram notifications in addition to email
 
-## Donations
+## 💸 Donations
 
 If you'd like to support this project:
 
-- **ARS (Argentina)**  
+- 🇦🇷 ARS (Argentina)  
   Alias: `lazaro.503.alaba.mp`
 
-- **USD (Argentina only, local transfers)**  
+- 🌎 USD (Argentina only, local transfers)  
   Alias: `ahogada.duras.foca`
