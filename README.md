@@ -73,3 +73,13 @@ meli-price-watcher/
 - [ ] Deploy on AWS Lambda + EventBridge to run without a dedicated server
 - [ ] Multi-country support (MLA=AR, MLB=BR, MLM=MX...)
 - [ ] Telegram notifications in addition to email
+
+## Donations
+
+If you'd like to support this project:
+
+- **ARS (Argentina)**  
+  Alias: `lazaro.503.alaba.mp`
+
+- **USD (Argentina only, local transfers)**  
+  Alias: `ahogada.duras.foca`
